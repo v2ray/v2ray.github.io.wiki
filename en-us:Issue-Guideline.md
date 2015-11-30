@@ -22,4 +22,18 @@ Please file one issue for each problem you have. If you have multiple problems u
 ### Chat
 For other topics that are not quite bugs. 'Chat' issues will be closed after 7 days of inactivity.
 
-To be continued....
+### Enhancement
+Suggestions for new features.
+
+## The following categories are for admin use only
+### Duplicate
+This issue is duplicated with a previous issue.
+
+### Help Wanted
+Issues marked as "Help Wanted" accepts pull requests. Contribution is welcome for this kind of issues.
+
+### Invalid
+Issues that are not reproducible, or not in V2Ray's scope.
+
+### Won't fix
+An valid issue, admin decided not to fix it. 
