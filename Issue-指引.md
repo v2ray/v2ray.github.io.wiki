@@ -1,3 +1,5 @@
+\<中文|[[English|en-us:Issue-Guideline]]\>
+
 在新建 Issue 之前请先阅读下面的内容，以提高 Issue 的质量和效率。
 
 ## 语言
