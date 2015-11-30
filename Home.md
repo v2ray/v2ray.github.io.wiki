@@ -15,6 +15,6 @@ V2Ray 提供了一个免费的[[官方服务器]]，以便非专业用户更快�
 请参考下列步骤：
 * 了解 V2Ray 的[[工作机制]]；
 * [[下载并运行 V2Ray|安装方式]]；
-* 在 Windows 或 Mac OS X 上[配置 V2Ray 客户端](https://www.v2ray.com/#a=guide-zh-cn)；
-* 在你的 VPS 上[配置 V2Ray 服务器](https://www.v2ray.com/#a=guide-server-zh-cn)；
-* 了解 V2Ray 的[常见错误信息](https://www.v2ray.com/#a=errors-zh-cn)；
+* 在 Windows 或 Mac OS X 上[[配置 V2Ray 客户端|客户端配置]]；
+* 在你的 VPS 上[[配置 V2Ray 服务器|服务器配置]]；
+* 了解 V2Ray 的[[常见错误信息]]；
