@@ -1,4 +1,4 @@
-中文 | [[English|en-us:Home]]
+\<中文 | [[English|en-us:Home]]\>
 
 V2Ray 项目是一个免费的跨平台工具，可以助你加密网络流量，绕过网络供应商的干扰。
 
