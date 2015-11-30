@@ -1,3 +1,5 @@
+\<English | [[中文|Issue 指引]]\>
+
 Please read the following content before submitting a new issue, to accelerate issue resolution.
 
 ## Language
