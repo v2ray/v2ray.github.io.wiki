@@ -1,1 +1,1 @@
-Copyright © V2Ray.com
+Copyright © V2Ray.com | [[更新 Wiki]]
