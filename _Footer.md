@@ -1,1 +1,1 @@
-Copyright © [V2Ray.com](https://www.v2ray.com/) | [[更新 Wiki]]
+Copyright © [V2Ray.com](https://www.v2ray.com/) | [[更新 Wiki]] | [捐赠](https://www.v2ray.com/#a=donate-zh-cn)
