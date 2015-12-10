@@ -1,6 +1,6 @@
 \< 中文 | [[English|en-us:Issue-Guideline]] \>
 
-在新建 Issue 之前请先阅读下面的内容，以提高 Issue 的质量和效率。
+在[新建 Issue](https://github.com/v2ray/v2ray-core/issues) 之前请先阅读下面的内容，以提高 Issue 的质量和效率。
 
 ## 语言
 V2Ray 支持中文和英文两种语言的 Issue，请选择你所熟悉的语言来提问，以避免一些不必要的误会。管理员会以 Issue 发起者使用的语言来回复；如果 Issue 使用了其它的语言，则以英文回复。
