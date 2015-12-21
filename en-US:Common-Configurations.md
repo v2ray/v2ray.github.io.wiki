@@ -11,5 +11,5 @@ Please note that JSON format does not support comments (those after "//"). Pleas
 ### Server
 * [[en-us:Example Configuration:VMess Server-side]]
 
-### 中转
+### Intermediate Forwarding
 * [[en-us:Example Configuration:VMess Domestic Forwarding Server]]
