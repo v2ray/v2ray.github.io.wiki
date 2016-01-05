@@ -23,6 +23,20 @@
     "protocol": "freedom",  // 主传出协议，参见[[协议列表]]。
     "settings": {}
   },
+  "inboundDetour": [
+    {
+      "protocol": "vmess",   // 可选，开启多个 VMess 端口
+      "port": "30001-30010", // 开放 30001 到 300010 这 10 个端口
+      "settings": {
+        "clients": [  // VMess 配置，和主传入协议类似
+          {
+            "id": "3b129dec-72a3-4d28-aeee-028a0fe86e22",
+            "level": 1
+          }
+        ]
+      }
+    }
+  ],
   "outboundDetour": [
     {
       "protocol": "blackhole",  // 额外的传出协议，参见[[协议列表]]。
