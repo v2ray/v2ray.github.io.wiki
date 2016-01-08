@@ -22,7 +22,7 @@ V2Ray 提供了一个免费的[[官方服务器]]，以便非专业用户更快�
 ## 联系方式
 * 聊天室：[https://gitter.im/v2ray/v2ray-core](https://gitter.im/v2ray/v2ray-core)
 * Twitter：[https://twitter.com/projectv2ray](https://twitter.com/projectv2ray)
-* 私下联系：love@v2ray.com
+* 私下联系：love@v2ray.com [PGP 公钥](https://github.com/v2ray/v2ray.github.io/blob/master/content/pgp.md)
 
 ## 安装并使用 V2Ray
 请参考下列步骤：
