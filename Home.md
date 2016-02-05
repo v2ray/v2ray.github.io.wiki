@@ -22,19 +22,25 @@ V2Ray 在以下平台中可用：
 * Linux 2.6.23 及之后版本（x86 / amd64 / arm / arm64）；
   * 包括但不限于 Debian 7 / 8、Ubuntu 12.04 / 14.04 及后续版本、CentOS 6 / 7、Arch Linux；
 
-## 免费服务器
-V2Ray 提供了一个免费的[[官方服务器]]，以便非专业用户更快地上手。第一次使用 V2Ray 请参考[[初次使用]]教程。
-
 ## 联系方式
 * 聊天室：[https://gitter.im/v2ray/v2ray-core](https://gitter.im/v2ray/v2ray-core)
 * Twitter：[https://twitter.com/projectv2ray](https://twitter.com/projectv2ray)
 * 私下联系：love@v2ray.com [PGP 公钥](https://github.com/v2ray/v2ray.github.io/blob/master/content/pgp.md)
 
-## 安装并使用 V2Ray
-请参考下列步骤：
-* 确保你所使用的计算机都设置了正确的时间，时区可以不一样，但对应的 UTC 时间必须一致（误差不超过三分钟）；
-* 了解 V2Ray 的[[工作机制]]；
-* [[下载并运行 V2Ray|安装方式:-预编译程序]]；
-* 在 Windows 或 Mac OS X 上[[配置 V2Ray 客户端|客户端配置]]；
-* 在你的 VPS 上[[配置 V2Ray 服务器|服务器配置]]；
-* 了解 V2Ray 的[[常见错误信息]]；
+## 新手上路
+* V2Ray 的[[工作机制]]
+* [[下载并运行 V2Ray|初次使用]]
+* [[配置 V2Ray 客户端|客户端配置]]
+* [[常见错误信息]]
+* [[常用配置列表]]
+* [[网友经验]]
+
+## 进阶使用
+* [[配置文件]]
+* [[协议列表]]
+* [[Effective-V2Ray]]
+
+## 开发相关
+* [[开发计划]]
+* [[开发指引]]
+* [[核心设计]]
